@@ -1,0 +1,58 @@
+# 依赖目录
+node_modules/
+jspm_packages/
+
+# 构建输出目录
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# 日志文件
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# 编辑器和 IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-*
+
+# 环境变量文件（可能包含敏感信息）
+.env
+.env.local
+.env.*.local
+
+# 临时文件
+.cache/
+.temp/
+.tmp/
+*.tmp
+
+# 操作系统生成文件
+Thumbs.db
+Desktop.ini
+
+# 测试覆盖率报告
+coverage/
+.nyc_output/
+
+# 可选的 npm 缓存目录
+.npm
+
+# 可选的 eslint 缓存
+.eslintcache
+
+# 可选的 stylelint 缓存
+.stylelintcache
+
+# 打包文件
+*.zip
+*.tar.gz
